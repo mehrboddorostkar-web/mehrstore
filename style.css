@@ -704,3 +704,27 @@ color:#bbb;
 line-height:1.8;
 
 }س
+nav a {
+    color: #00eaff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+    text-shadow: 0 0 10px #00eaff, 0 0 20px #00eaff;
+}
+nav ul li a {
+    color: #00eaff !important;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ffffff !important;
+    text-shadow: 0 0 10px #00eaff, 0 0 20px #00eaff, 0 0 40px #00eaff;
+}
